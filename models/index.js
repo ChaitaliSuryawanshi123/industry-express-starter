@@ -37,6 +37,7 @@ const models = {
 models.User.hasMany(models.Order, { foreignKey: 'user_id' }); 
 models.Order.belongsTo(models.User, { foreignKey: 'user_id' }); 
 
-models.Product.hasMany(models.Order, { foreignKey: 'product_id' }); models.Order.belongsTo(models.Product, { foreignKey: 'product_id' });
+models.Product.hasMany(models.Order, { foreignKey: 'product_id' }); 
+models.Order.belongsTo(models.Product, { foreignKey: 'product_id' });
 
 export { sequelize }; export default models;

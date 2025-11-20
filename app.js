@@ -5,7 +5,7 @@ import morgan from 'morgan'; //Logs each HTTP request (GET, POST, response time,
 import dotenv from 'dotenv'; //Loads environment variables from .env into process.env
 dotenv.config(); //This reads your .env file and makes variables available ,You can then access them like: process.env.PORT
 import { sequelize } from './models/index.js';
-/*imports your Sequelize database instance that manages:DB connection ,Models,Associations,Syncing,
+/*imports your Sequelize database instance that manages:DB connection,Models,Associations,
 Migrations */
 import logger, { stream } from './utils/logger.js'; /*Custom write stream from your Winston logger ,so Morgan logs get saved using Winston */
 
